@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Krish Nimavat — Freelance Web Developer. Modern, fast, animated websites.">
+  <title>Krish Nimavat — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">KN.</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="why-me.html" class="nav-link">Why Me</a></li>
+
+      </ul>
+      <a href="contact.html" class="nav-cta">Start a Project</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="mobile-overlay" id="mobileOverlay">
+    <div class="mobile-header">
+      <a href="index.html" class="mobile-logo">KN.</a>
+      <button class="mobile-close" id="mobileClose">&times;</button>
+    </div>
+    <ul class="mobile-links">
+      <li><a href="index.html" class="mobile-link">Home</a><span class="mobile-divider"></span></li>
+      <li><a href="about.html" class="mobile-link">About</a><span class="mobile-divider"></span></li>
+      <li><a href="services.html" class="mobile-link">Services</a><span class="mobile-divider"></span></li>
+      <li><a href="why-me.html" class="mobile-link">Why Me</a><span class="mobile-divider"></span></li>
+
+    </ul>
+    <a href="contact.html" class="mobile-cta">Start a Project</a>
+  </div>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="hero-blob hero-blob--1"></div>
+        <div class="hero-blob hero-blob--2"></div>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-text fade-up">
+          <span class="hero-badge">Available for new projects</span>
+          <h1>
+            I build websites<br>
+            <span class="hero-highlight">that don't feel like templates</span>
+          </h1>
+          <p class="hero-desc">I'm Krish — a freelance web developer creating modern, animated, and fast-loading websites. No fluff, just thoughtful code.</p>
+          <div class="hero-btns">
+            <a href="contact.html" class="btn btn-primary">Start a Project</a>
+            <a href="services.html" class="btn btn-outline">See What I Build</a>
+          </div>
+        </div>
+        <div class="hero-visual fade-up delay-200">
+          <div class="hero-illu">
+            <svg viewBox="0 0 400 380" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="50" y="20" width="300" height="220" rx="16" fill="white" stroke="#E8ECF1" stroke-width="2"/>
+              <rect x="70" y="42" width="260" height="14" rx="6" fill="#6C5CE7" opacity="0.12"/>
+              <rect x="70" y="66" width="180" height="10" rx="5" fill="#6C5CE7" opacity="0.08"/>
+              <rect x="70" y="86" width="220" height="10" rx="5" fill="#6C5CE7" opacity="0.08"/>
+              <rect x="70" y="106" width="150" height="10" rx="5" fill="#6C5CE7" opacity="0.08"/>
+              <rect x="70" y="140" width="200" height="10" rx="5" fill="#00B39C" opacity="0.12"/>
+              <rect x="70" y="160" width="130" height="10" rx="5" fill="#00B39C" opacity="0.12"/>
+              <rect x="70" y="180" width="220" height="10" rx="5" fill="#00B39C" opacity="0.12"/>
+              <rect x="70" y="210" width="100" height="10" rx="5" fill="#FFD166" opacity="0.2"/>
+              <rect x="160" y="270" width="80" height="80" rx="12" fill="#6C5CE7" opacity="0.08"/>
+              <rect x="160" y="270" width="40" height="40" rx="8" fill="#6C5CE7" opacity="0.15"/>
+              <circle cx="340" cy="60" r="40" fill="#00B39C" opacity="0.06"/>
+              <circle cx="340" cy="60" r="20" fill="#00B39C" opacity="0.1"/>
+              <circle cx="60" cy="300" r="30" fill="#FFD166" opacity="0.1"/>
+              <circle cx="60" cy="300" r="15" fill="#FFD166" opacity="0.16"/>
+              <path d="M200 360 L225 390 L175 390 Z" fill="#6C5CE7" opacity="0.06"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator"><span>Scroll</span><div class="scroll-line"></div></div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header fade-up" style="text-align:center;margin:0 auto 48px">
+          <span class="section-tag">Skills</span>
+          <h2>What I'm good at.</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-item fade-up"><div class="skill-header"><span>HTML &amp; CSS</span><span class="skill-pct">95%</span></div><div class="skill-bar"><div class="skill-fill" data-width="95"></div></div></div>
+          <div class="skill-item fade-up delay-100"><div class="skill-header"><span>JavaScript</span><span class="skill-pct">85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+          <div class="skill-item fade-up delay-200"><div class="skill-header"><span>React</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+          <div class="skill-item fade-up delay-300"><div class="skill-header"><span>TypeScript</span><span class="skill-pct">75%</span></div><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+          <div class="skill-item fade-up"><div class="skill-header"><span>Tailwind CSS</span><span class="skill-pct">88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+          <div class="skill-item fade-up delay-100"><div class="skill-header"><span>Node.js</span><span class="skill-pct">70%</span></div><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></div>
+          <div class="skill-item fade-up delay-200"><div class="skill-header"><span>Performance</span><span class="skill-pct">85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+          <div class="skill-item fade-up delay-300"><div class="skill-header"><span>Responsive Design</span><span class="skill-pct">95%</span></div><div class="skill-bar"><div class="skill-fill" data-width="95"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header fade-up" style="text-align:center;margin:0 auto 48px">
+          <span class="section-tag">Process</span>
+          <h2>How it works.</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-line"></div>
+          <div class="timeline-item fade-up">
+            <div class="timeline-num">01</div>
+            <div class="timeline-content"><h3>You Contact Me</h3><p>Reach out with your idea. We schedule a quick call to discuss scope and goals.</p></div>
+          </div>
+          <div class="timeline-item timeline-right fade-up delay-100">
+            <div class="timeline-num">02</div>
+            <div class="timeline-content"><h3>We Discuss</h3><p>I ask questions, share ideas, and we agree on the plan. No surprises.</p></div>
+          </div>
+          <div class="timeline-item fade-up delay-200">
+            <div class="timeline-num">03</div>
+            <div class="timeline-content"><h3>I Build</h3><p>Clean code, smooth animations, regular updates. You see progress as it happens.</p></div>
+          </div>
+          <div class="timeline-item timeline-right fade-up delay-300">
+            <div class="timeline-num">04</div>
+            <div class="timeline-content"><h3>Launch</h3><p>Polished, tested, and delivered. You own the site fully — no locked-in contracts.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-center">
+      <div class="container">
+        <div class="fade-up">
+          <span class="section-tag">Let's Talk</span>
+          <h2 style="font-family:var(--font-head);font-size:clamp(1.5rem,3.5vw,2.2rem);font-weight:700;margin-bottom:12px;letter-spacing:-0.03em">Have a project in mind?</h2>
+          <p style="color:var(--text-muted);margin-bottom:28px;max-width:480px;margin-left:auto;margin-right:auto">No pitch decks, no long proposals. Just send a message and we'll figure it out.</p>
+          <a href="contact.html" class="btn btn-primary">Start a Project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">KN.</span>
+      <p class="footer-copy">&copy; 2026 Krish Nimavat. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
